@@ -1,0 +1,74 @@
+---
+import '@fontsource-variable/dm-sans/opsz.css';
+import '@fontsource-variable/playfair-display/wght-italic.css';
+import '../styles/global.css';
+---
+
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kristina Svynar · UI/UX &amp; Web Designer</title>
+    <meta
+      name="description"
+      content="Portfolio von Kristina Svynar, UI/UX & Web Designer. Lehrstelle 2027 als Interactive Media Designerin EFZ gesucht."
+    />
+  </head>
+  <body>
+    <header class="header">
+      <div class="header__inner">
+        <a class="logo" href="/"><strong>kristina</strong> svynar.</a>
+        <nav class="nav" aria-label="Hauptnavigation">
+          <a class="nav__link" href="#ueber-mich">Über mich</a>
+          <a class="nav__link" href="#projekte">Projekte</a>
+          <a class="button button--outline button--small" href="#kontakt">
+            Kontakt <span aria-hidden="true">↗</span>
+          </a>
+          <span class="language">
+            <span class="language__icon" aria-hidden="true"></span>
+            DE · Deutsch
+          </span>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero__text">
+          <p class="hero__hello">Hallo, ich bin</p>
+          <h1 class="hero__name">
+            <span class="hero__first">Kristina</span>
+            <span class="hero__last">Svynar.</span>
+          </h1>
+          <p class="hero__role">UI/UX &amp; Web Designer</p>
+          <p class="hero__intro">
+            Ich gestalte Websites und mobile Benutzeroberflächen mit einem besonderen Fokus auf
+            visuelle Konsistenz – von Farben und Typografie bis hin zu Bildern und Abständen. Für
+            2027 suche ich eine Lehrstelle als Interactive Media Designerin EFZ, bei der ich
+            Designstudios und Produktteams dabei unterstützen kann, einheitliche, ansprechende und
+            benutzerfreundliche digitale Erlebnisse zu gestalten.
+          </p>
+          <div class="hero__actions">
+            <a class="button button--solid" href="#projekte">
+              Meine Projekte <span aria-hidden="true">↗</span>
+            </a>
+            <a class="button button--outline" href="#kontakt">Kontakt aufnehmen</a>
+          </div>
+          <p class="hero__status">
+            Lehrstelle 2027 · Interactive Media Designerin EFZ
+            <small>Offen für passende Junior-Möglichkeiten</small>
+          </p>
+        </div>
+
+        <figure class="portrait">
+          <p class="portrait__label" aria-hidden="true">Das bin ich <span>↴</span></p>
+          <div class="portrait__frame">
+            <img src="/images/portrait.jpg" alt="Porträt von Kristina Svynar" width="390" height="498" />
+          </div>
+          <figcaption class="portrait__note">Ein Auge fürs Detail.<br />Und Lust auf mehr.</figcaption>
+        </figure>
+      </section>
+    </main>
+  </body>
+</html>
