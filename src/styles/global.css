@@ -201,10 +201,13 @@ a:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
 @media (max-width: 900px) {
   .header__inner { padding-inline: 24px; }
   .nav { gap: 16px; }
-  .hero { padding: 40px 24px 56px; grid-template-columns: minmax(0, 1fr); row-gap: 80px; }
+  .hero { padding: 40px 24px 56px; display: flex; flex-direction: column; }
+  /* Фото одразу після імені та ролі, а вже потім текст і кнопки */
+  .hero__text { display: contents; }
+  .hero__intro, .hero__actions, .hero__status { order: 1; }
   .hero__first { font-size: clamp(64px, 19vw, 136px); }
   .hero__last { font-size: clamp(60px, 17.5vw, 125px); margin-left: 6vw; }
-  .portrait { max-width: 400px; margin: 0 auto; width: calc(100% - 24px); }
+  .portrait { max-width: 400px; margin: 64px auto 36px; width: calc(100% - 24px); }
   .portrait__note { left: -12px; }
 }
 
